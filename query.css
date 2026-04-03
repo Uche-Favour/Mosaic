@@ -1,0 +1,39 @@
+
+
+@media(max-width: 768px){
+    .hero-illustration{
+        display: none; /* This removes the image entirely */
+    }
+
+    .hero-text{
+        text-align: center; /* Centers the text once the image is gone */
+    }
+
+    .doodle{
+        display: inline-block;
+        width: 80px;
+        position: absolute;
+        z-index: 3;
+    }
+
+    .doodle-love{
+        left: 20px;
+        top: 150px;
+    }
+
+    .doodle-arrow-right{
+        left: 20px;
+        bottom: 50px;
+    }
+
+    .doodle-star{
+        right: 20px;
+        top: 100px;
+    }
+
+    .doodle-love-2{
+        bottom: 70px;
+        right: 20px;
+        width: 50px;
+    }
+}
