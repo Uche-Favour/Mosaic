@@ -31,7 +31,7 @@ joinForm.addEventListener('submit', (event)=>{
         autoplay
         loop></dotlottie-wc>
 
-        <p class="modal-paragraph" id="modal-paragraph"  >Hi <span class="modal-text-highlight"{>${fullName}</span>, check your mail to confirm and reveal your next steps in <span style="font-weight: 700;">Mosaic</span></p>
+        <p class="modal-paragraph" id="modal-paragraph"  >Hi <span class="modal-text-highlight">${fullName}</span>, check your mail to confirm and reveal your next steps in <span style="font-weight: 700;">Mosaic</span></p>
         
         <button class="modal-Btn" id="resend-btn">Resend Link</button>`;
 
